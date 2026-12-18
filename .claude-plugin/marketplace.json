@@ -1,0 +1,6 @@
+{
+  "name": "dataset-audit-bookworm",
+  "owner": { "name": "yoorym-kim" },
+  "description": "책벌레 먹물의 데이터셋 검수 서고",
+  "plugins": [{ "name": "dataset-audit-bookworm", "source": "./" }]
+}
