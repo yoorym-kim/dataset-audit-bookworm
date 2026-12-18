@@ -47,9 +47,10 @@ The `/dataset-audit` skill talks with you in the main conversation. The heavy me
 ## Example
 
 ```text
-      ,-.  ,-.  ,-.  ,-.
-     (   )(   )(   )(o o)
-      `-'  `-'  `-'  \_/
+                   \ /
+    ,-.  ,-.  ,-. ,-----.
+   (   )(   )(   )( ^_^ )
+    `-'  `-'  `-' `-----'
 
    Inkworm: I'll go through the stacks one page at a time.   (shown in Korean)
 ```
@@ -106,7 +107,6 @@ You can skip the plugin and copy two files.
 - Hashes catch **identical files** only. Near-duplicates (resized or re-encoded copies) are not caught.
 - What is inside an image (mislabeled content, whether a face appears) is only suspected from file names, folder names and statistics. A human must confirm.
 - Anything not checked is marked "not checked" in the report.
-- The plugin install path has not been confirmed on another machine yet. If it fails, use the copy method above.
 
 ## License
 
