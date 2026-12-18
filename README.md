@@ -2,7 +2,7 @@
 
 # 🐛 Dataset Audit Bookworm
 
-> Before you hit train, shall we look through the stacks first? - Inkworm (먹물)
+> Before you hit train, shall we look through the stacks first? Wiggle wiggle~ - Inkworm (먹물)
 
 When a model scores strangely, half the time the culprit is the data, not the code. The same image sits in both train and val, a torn file hides in a folder, or one class fills the whole shelf.
 So a small dataset inspector now lives in your terminal.
@@ -52,7 +52,7 @@ The `/dataset-audit` skill talks with you in the main conversation. The heavy me
    (   )(   )(   )( ^_^ )
     `-'  `-'  `-' `-----'
 
-   Inkworm: I'll go through the stacks one page at a time.   (shown in Korean)
+   Inkworm: I'll go through the stacks one page at a time! Wiggle wiggle~   (shown in Korean)
 ```
 
 ```text
@@ -64,7 +64,7 @@ The `/dataset-audit` skill talks with you in the main conversation. The heavy me
 | 2 Integrity | Problem | one 0-byte file, one unreadable file |
 | 4 Duplicates / leakage | Warning | one exact duplicate pair inside train, 0 cross-split duplicates |
 
-Inkworm: Found two torn books. They would crash loading or become fake samples.
+Inkworm: Oh no, two torn books! They would crash loading or become fake samples.
 ```
 
 > The table above comes from a fake dataset with planted defects, used to show the format.
@@ -111,3 +111,5 @@ You can skip the plugin and copy two files.
 ## License
 
 [MIT](LICENSE)
+
+☕ If Inkworm helped, and we meet some day, buy me a coffee. Entirely optional.
